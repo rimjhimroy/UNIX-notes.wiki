@@ -1,0 +1,1 @@
+These notes are mainly for personal use.
