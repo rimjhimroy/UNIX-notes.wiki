@@ -40,11 +40,11 @@ sudo mount -t cifs -o username=choudhury //130.92.155.10/EcoGen /media/EcoGen
 ### Restart p910 display
 `sudo systemctl restart display-manager.service`
 
+### Get python module version 
+`pip freeze | grep pysam`
 
 ### Change timestamp:
 `find . -exec touch {} \;`
-
-
 
 ### Find files
 `find / -name '*libfontconfig1*'`
