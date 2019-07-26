@@ -1,0 +1,10 @@
+**Wiki**
+
+* [Home](https://github.com/rimjhimroy/UNIX_notes/wiki)
+
+**Setting up your work environment in Unix**
+
+* [Bash advanced](https://github.com/rimjhimroy/UNIX_notes/wiki/Bash-advanced)
+* [Working with conda environments](https://github.com/rimjhimroy/UNIX_notes/wiki/Working-with-conda-environments)
+* [Start jupyter notebook on a cluster computer](https://github.com/rimjhimroy/UNIX_notes/wiki/Start-jupyter-notebook-on-a-cluster-computer)
+* [Working on a cluster computer using Slurm](https://github.com/rimjhimroy/UNIX_notes/wiki/Working-on-a-cluster-computer-using-Slurm)
