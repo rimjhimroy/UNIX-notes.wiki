@@ -1,6 +1,6 @@
 ### Truncate a column in a table upto first comma
 ```
-awk '{split($1,a,/,/);$1=a[1]}1' Oxalis_LTRRT1.gff3
+awk '{split($1,a,/,/);$1=a[1]}1' TR.gff3
 ```
 
 ### Recursively find files
@@ -11,7 +11,7 @@ find . -print | grep -i foo
 
 ### Awk to check is subtraction of two columns is greater than something.. used to filter gff3 by length
 ```
-awk ' $6 < 250 ' oxalis_genome.fasta.ltr.sort.gff3 > oxalis_genome.fasta.ltr.80.gff3
+awk ' $6 < 250 ' genome.fasta.sort.gff3 > genome.fasta.80.gff3
 ```
 
 
@@ -22,17 +22,17 @@ paste file1 file2 | column -s $'\t' -t
 
 ### Change (flip) two columns
 ```
-awk '{ print $2 "\t" $1}' LTR.nos | column -t >LTR.nos.flip
+awk '{ print $2 "\t" $1}' TR.nos | column -t >TR.nos.flip
 ```
 
 ### Convert space separated files to tab separated
 ```
-sed 's/ /\t/g' Oxalis_LTRRT1.bed
+sed 's/ /\t/g' TR1.bed
 ```
 
 ### Replace value from one column with value from another column in the same file
 ```
-awk '{$4 = $10; print $0}' Oxalis_LTRRT2.bed
+awk '{$4 = $10; print $0}' TR.bed
 ```
 
 ### Recursively find files containing pattern
@@ -110,11 +110,11 @@ diff --new-line-format="" --unchanged-line-format="" <(sort file1) <(sort file2)
 ### Remove everything upto a colon
 ```
 sed 's/^[^:]*://g' textwithcolon.txt
-sed -e 's/^[^|]*|/>/g' Oxalis_LTRRT2.fasta > Oxalis_LTRRT2_new.fasta
+sed -e 's/^[^|]*|/>/g' TR.fasta > TR_new.fasta
 ```
 or
 ```
-sed -e 's/[^|]*|/>/' Oxalis_LTRRT2.fasta > Oxalis_LTRRT2_new.fasta
+sed -e 's/[^|]*|/>/' TR.fasta > TR_new.fasta
 ```
 
 ``` 
