@@ -1,6 +1,3 @@
-### Get python module version 
-pip freeze | grep pysam
-
 ### Truncate a column in a table upto first comma
 ```
 awk '{split($1,a,/,/);$1=a[1]}1' Oxalis_LTRRT1.gff3
