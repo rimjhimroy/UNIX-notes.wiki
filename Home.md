@@ -6,5 +6,6 @@ I have listed some command lines I find useful for day-to-day bioinformatics.
 * [Start jupyter notebook on a cluster computer](https://github.com/rimjhimroy/UNIX_notes/wiki/Start-jupyter-notebook-on-a-cluster-computer)
 * [Working on a cluster computer using Slurm](https://github.com/rimjhimroy/UNIX_notes/wiki/Working-on-a-cluster-computer-using-Slurm)
 * [Unix file transformation](https://github.com/rimjhimroy/UNIX_notes/wiki/Unix-file-transforrmations)
+* [Fasta file transformation](https://github.com/rimjhimroy/UNIX-notes/wiki/Fasta-file-transformation)
 
 More to come soon...  
