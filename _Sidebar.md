@@ -12,3 +12,4 @@
 ## **Advanced file transformation**
 
 * [Unix file transformation](https://github.com/rimjhimroy/UNIX_notes/wiki/Unix-file-transforrmations)
+* [Fasta file transformation](https://github.com/rimjhimroy/UNIX-notes/wiki/Fasta-file-transformation)
