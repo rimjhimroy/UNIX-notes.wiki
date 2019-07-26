@@ -1,4 +1,3 @@
-## :memo:Bash advanced
 ### When problem entring a folder your own
 `chmod -R 755 foldername`
 
