@@ -1,4 +1,5 @@
-### Install conda
+### Install Miniconda
+I use Miniconda instead of anaconda as it is light-weight and I can install only the softwares (versions) I need.  
 ```
 wget https://repo.continuum.io/miniconda/Miniconda3-latest-Linux-x86_64.sh
 chmod +x Miniconda3-latest-Linux-x86_64.sh
