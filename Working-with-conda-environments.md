@@ -6,7 +6,7 @@ chmod +x Miniconda3-latest-Linux-x86_64.sh
 ./Miniconda3-latest-Linux-x86_64.sh 
 conda config --set auto_activate_base False
 conda update conda
-create latest python2 and 3 environment
+#create latest python2 and 3 environment
 conda create -n py2 python=2
 conda create -n py3 python=3
 ```
