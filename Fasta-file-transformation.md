@@ -22,8 +22,10 @@ awk 'FNR==NR { array[$1]=$2; next } { for (i in array) gsub("\\<"i"\\>", array[i
 ```
 pigz -p 10 -dc barcoded.fastq.gz | wc -l
 ```
+### Get flowcell info from fastq.gz
 
 ### fastq to fasta
+for i in $( ls *.gz ); do x=$(zcat $i | head -n 1 |  awk -F ":" '{print $2}'); echo $i $x; done > names.txt
 
 ### Shorten fasta names
 ```
