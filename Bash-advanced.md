@@ -63,7 +63,10 @@ use screen, execute command and then Ctrl a+d to detatch
 screen -rd #to reattach
 rsync -avz --stats --safe-links C201SC18110128/C101HW18110129_TR/raw_data/W22* rchoudhury@binfservms01.unibe.ch:/data/users/rchoudhury/.
 ```
-
+### batch rename files using a list
+```
+while read from to; do echo "mv ${from} $to"; done < ../Fastq_new_sample_names.txt
+```
 ### md5sum
 ```
 $ md5sum file1.fastq.gz # before
