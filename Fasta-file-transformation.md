@@ -5,7 +5,10 @@
 ```
 seqkit rmdup -n -D duplicated.temp -d dup.temp -j 10 -o all_dedup_march2019.fasta all_march2019.fasta
 ```
-
+### Batch files rename using filename list
+```
+while read from to; do echo "mv ${from} $to"; done < ../Fastq_new_sample_names2.txt
+```
 ### Replace fasta headers with list
 ```
 seqkit replace -p "(.+)" -r '{kv}|$1' -k names.txt seq.fa 
