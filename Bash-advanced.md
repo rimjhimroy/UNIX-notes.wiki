@@ -1,6 +1,9 @@
 ### When problem entring a folder your own
 `chmod -R 755 foldername`
 
+### Add new user
+`sudo adduser username`
+
 ### Add members to a Group
 `usermod -aG group user`
 
