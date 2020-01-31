@@ -86,7 +86,10 @@ gt sequniq test.fa > uniq.fasta
 ```
 $PROG/keep_longest_fasta/keep_longest.py
 ```
-
+### Filter fasta less than N basepairs
+```
+bioawk -c fastx '{ if(length($seq) > 1000) { print ">"$name; print $seq }}' in.fasta > out.fasta
+```
 ### Sort fasta by length 
 ```
 seqkit sort -l hairpin.fa
