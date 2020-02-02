@@ -4,6 +4,9 @@
 ### Add new user
 `sudo adduser username`
 
+### Create new group
+`sudo groupadd editorial`
+
 ### Add members to a Group
 `usermod -aG group user`
 
