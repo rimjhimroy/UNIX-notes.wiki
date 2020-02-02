@@ -9,6 +9,12 @@ conda update conda
 #create latest python2 and 3 environment
 conda create -n py2 python=2
 conda create -n py3 python=3
+
+#create separate environment for your software and install them in those environments
+#For example
+conda create -n TRINITY #creates a new environment named TRINITY
+conda activate TRINITY #loads the TRINITY environment
+conda install -c bioconda trinity #installs trinity along with all its software dependencies inside TRINITY environment
 ```
 
 ### Set local lib path to miniconda env, useful for LD_LIBRARY_PATH
